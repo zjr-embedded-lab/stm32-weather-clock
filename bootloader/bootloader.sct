@@ -1,0 +1,17 @@
+; Scatter file for the bootloader image.
+;
+; The bootloader starts at the beginning of internal Flash and jumps to the
+; application image at 0x08020000.
+
+LR_IROM1 0x08000000 0x00008000  {
+  ER_IROM1 0x08000000 0x00008000  {
+    *.o (RESET, +First)
+    *(InRoot$$Sections)
+    .ANY (+RO)
+    .ANY (+XO)
+  }
+
+  RW_IRAM1 0x20000000 0x00020000  {
+    .ANY (+RW +ZI)
+  }
+}

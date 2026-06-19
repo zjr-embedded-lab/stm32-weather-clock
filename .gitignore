@@ -1,0 +1,26 @@
+# Keil build output
+mdk/Objects/
+mdk/Listings/
+mdk/DebugConfig/
+mdk/RTE/
+bootloader/Objects/
+bootloader/Listings/
+bootloader/DebugConfig/
+bootloader/RTE/
+
+# Keil user/local state
+*.uvoptx
+*.uvguix.*
+*.scvd
+
+# Generated temp/build folders
+app/build/
+app/image/build/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# ugreen nas sync
+**/@eaDir
